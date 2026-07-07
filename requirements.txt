@@ -1,0 +1,10 @@
+torch>=2.0.0
+transformers>=4.37.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+Pillow>=9.0.0
+qwen-vl-utils
+einops
+
+# Optional: Required ONLY if you want to use the GGUF models.
+llama-cpp-python>=0.2.75
